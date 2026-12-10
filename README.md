@@ -2,13 +2,14 @@
 
 <p align="center">
   <b>Mathematics &amp; Computing @ BITS Pilani, Goa</b><br>
-  I build AI agents, reliable backends and cross-platform apps, and I fix bugs in open source.
+  I build AI agents, reliable backends and cross-platform apps, and I contribute to open source (DevTrack, PyTorch, Brian2).
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/adwaiteklavya"><img src="https://img.shields.io/badge/LinkedIn-adwaiteklavya-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Codeforces-Specialist%20(1400)-1F8ACB?logo=codeforces&logoColor=white" alt="Codeforces Specialist">
   <img src="https://img.shields.io/badge/upGrad%20CodeEd%20Hackathon-1st%20of%205%2C000%2B-F5A623" alt="Hackathon winner">
+  <a href="https://github.com/Priyanshu-byte-coder/devtrack/pulls?q=is%3Apr+author%3Aawakedupex+is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3APriyanshu-byte-coder%2Fdevtrack%20author%3Aawakedupex%20is%3Apr%20is%3Amerged&amp;label=DevTrack%20PRs%20merged&amp;color=2ea44f&amp;logo=github" alt="DevTrack PRs merged"></a>
 </p>
 
 ---
