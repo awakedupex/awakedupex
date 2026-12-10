@@ -23,10 +23,14 @@
 
 | Project | Contribution | Status |
 |---|---|---|
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Mentor and Personality prompts gave the model a 365-day count beside 90-day figures; every figure now states its period, with eval coverage ([#4725](https://github.com/Priyanshu-byte-coder/devtrack/pull/4725)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/4725?label=) |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Feature: AI Mentor insight cards translated into Spanish, Hindi and Portuguese ([#4723](https://github.com/Priyanshu-byte-coder/devtrack/pull/4723)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/4723?label=) |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Mentor counted the last 30 *active* days as the last 30 calendar days ([#4129](https://github.com/Priyanshu-byte-coder/devtrack/pull/4129)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/4129?label=) |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | "Fast PR turnaround" was hidden from the fastest mergers ([#4452](https://github.com/Priyanshu-byte-coder/devtrack/pull/4452)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/4452?label=) |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Resume fallback wrote broken sentences ([#4454](https://github.com/Priyanshu-byte-coder/devtrack/pull/4454)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/4454?label=) |
 | [Brian2](https://github.com/brian-team/brian2) | `KeyError` in `Network.restore()` for `run_regularly` clocks ([#1971](https://github.com/brian-team/brian2/pull/1971)) | ![](https://img.shields.io/github/pulls/detail/state/brian-team/brian2/1971?label=) |
+| [PyTorch](https://github.com/pytorch/pytorch) | `Sequential *= n` broke on named submodules ([#208655](https://github.com/pytorch/pytorch/pull/208655)) | ![](https://img.shields.io/github/pulls/detail/state/pytorch/pytorch/208655?label=) |
+| [PyTorch](https://github.com/pytorch/pytorch) | `ParameterList`/`ParameterDict` stayed half-changed when a value was rejected ([#208656](https://github.com/pytorch/pytorch/pull/208656)) | ![](https://img.shields.io/github/pulls/detail/state/pytorch/pytorch/208656?label=) |
 
 ### 🚀 Featured projects
 
