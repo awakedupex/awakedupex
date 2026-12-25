@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Mathematics &amp; Computing @ BITS Pilani, Goa</b><br>
-  I build AI agents, reliable backends and cross-platform apps, and I contribute to open source (DevTrack, PyTorch, Brian2).
+  I build AI agents, reliable backends and cross-platform apps, and I contribute to open source (DevTrack, PyTorch, Brian2, GoReleaser).
 </p>
 
 <p align="center">
@@ -29,9 +29,14 @@
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Mentor counted the last 30 *active* days as the last 30 calendar days ([#4129](https://github.com/Priyanshu-byte-coder/devtrack/pull/4129)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/4129?label=) |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | "Fast PR turnaround" was hidden from the fastest mergers ([#4452](https://github.com/Priyanshu-byte-coder/devtrack/pull/4452)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/4452?label=) |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Resume fallback wrote broken sentences ([#4454](https://github.com/Priyanshu-byte-coder/devtrack/pull/4454)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/4454?label=) |
+| [GoReleaser](https://github.com/goreleaser/goreleaser) | Release notes kept a stray colon on every line when commit hashes were hidden ([#7447](https://github.com/goreleaser/goreleaser/pull/7447)) | ![](https://img.shields.io/github/pulls/detail/state/goreleaser/goreleaser/7447?label=) |
+| [Brian2](https://github.com/brian-team/brian2) | Importing pandas states with mixed data types failed ([#1997](https://github.com/brian-team/brian2/pull/1997)) | ![](https://img.shields.io/github/pulls/detail/state/brian-team/brian2/1997?label=) |
 | [Brian2](https://github.com/brian-team/brian2) | `KeyError` in `Network.restore()` for `run_regularly` clocks ([#1971](https://github.com/brian-team/brian2/pull/1971)) | ![](https://img.shields.io/github/pulls/detail/state/brian-team/brian2/1971?label=) |
 | [PyTorch](https://github.com/pytorch/pytorch) | `Sequential *= n` broke on named submodules ([#208655](https://github.com/pytorch/pytorch/pull/208655)) | ![](https://img.shields.io/github/pulls/detail/state/pytorch/pytorch/208655?label=) |
 | [PyTorch](https://github.com/pytorch/pytorch) | `ParameterList`/`ParameterDict` stayed half-changed when a value was rejected ([#208656](https://github.com/pytorch/pytorch/pull/208656)) | ![](https://img.shields.io/github/pulls/detail/state/pytorch/pytorch/208656?label=) |
+| [peakdet](https://github.com/physiopy/peakdet) | Peak detection crashed with NumPy 2.4 and later ([#113](https://github.com/physiopy/peakdet/pull/113)) | ![](https://img.shields.io/github/pulls/detail/state/physiopy/peakdet/113?label=) |
+| [CBRAIN CLI](https://github.com/aces/cbrain-cli) | `project list` stopped at 50 projects for administrators and site managers ([#120](https://github.com/aces/cbrain-cli/pull/120)) | ![](https://img.shields.io/github/pulls/detail/state/aces/cbrain-cli/120?label=) |
+| [CBRAIN CLI](https://github.com/aces/cbrain-cli) | Some uploaded files silently arrived under the wrong name ([#113](https://github.com/aces/cbrain-cli/pull/113)) | ![](https://img.shields.io/github/pulls/detail/state/aces/cbrain-cli/113?label=) |
 
 ### 🚀 Featured projects
 
