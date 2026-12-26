@@ -24,6 +24,9 @@
 
 | Project | Contribution | Status |
 |---|---|---|
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Feature: Project Tutor chat reads the source files a question is about ([#5409](https://github.com/Priyanshu-byte-coder/devtrack/pull/5409)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/5409?label=) |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Project Tutor's analysis left out main sections of the README ([#5408](https://github.com/Priyanshu-byte-coder/devtrack/pull/5408)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/5408?label=) |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Project Tutor chat missed README sections whose heading used other words than the question ([#5407](https://github.com/Priyanshu-byte-coder/devtrack/pull/5407)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/5407?label=) |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Resume misstated the number of merged pull requests ([#5357](https://github.com/Priyanshu-byte-coder/devtrack/pull/5357)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/5357?label=) |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Resume left out merged pull requests to other people's projects ([#5356](https://github.com/Priyanshu-byte-coder/devtrack/pull/5356)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/5356?label=) |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Project Tutor did not read source files in nested folders ([#5355](https://github.com/Priyanshu-byte-coder/devtrack/pull/5355)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/5355?label=) |
