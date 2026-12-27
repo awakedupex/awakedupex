@@ -9,7 +9,7 @@
   <a href="https://linkedin.com/in/adwaiteklavya"><img src="https://img.shields.io/badge/LinkedIn-adwaiteklavya-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Codeforces-Specialist%20(1400)-1F8ACB?logo=codeforces&logoColor=white" alt="Codeforces Specialist">
   <img src="https://img.shields.io/badge/upGrad%20CodeEd%20Hackathon-1st%20of%205%2C000%2B-F5A623" alt="Hackathon winner">
-  <a href="https://github.com/Priyanshu-byte-coder/devtrack/pulls?q=is%3Apr+author%3Aawakedupex+is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3APriyanshu-byte-coder%2Fdevtrack%20author%3Aawakedupex%20is%3Apr%20is%3Amerged&amp;label=DevTrack%20PRs%20merged&amp;color=2ea44f&amp;logo=github" alt="DevTrack PRs merged"></a>
+  <br><a href="https://github.com/Priyanshu-byte-coder/devtrack/pulls?q=is%3Apr+author%3Aawakedupex+is%3Amerged"><b>11 PRs merged into DevTrack</b></a>
 </p>
 
 ---
@@ -24,28 +24,32 @@
 
 | Project | Contribution | Status |
 |---|---|---|
-| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Feature: Project Tutor chat reads the source files a question is about ([#5409](https://github.com/Priyanshu-byte-coder/devtrack/pull/5409)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/5409?label=) |
-| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Project Tutor's analysis left out main sections of the README ([#5408](https://github.com/Priyanshu-byte-coder/devtrack/pull/5408)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/5408?label=) |
-| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Project Tutor chat missed README sections whose heading used other words than the question ([#5407](https://github.com/Priyanshu-byte-coder/devtrack/pull/5407)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/5407?label=) |
-| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Resume misstated the number of merged pull requests ([#5357](https://github.com/Priyanshu-byte-coder/devtrack/pull/5357)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/5357?label=) |
-| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Resume left out merged pull requests to other people's projects ([#5356](https://github.com/Priyanshu-byte-coder/devtrack/pull/5356)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/5356?label=) |
-| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Project Tutor did not read source files in nested folders ([#5355](https://github.com/Priyanshu-byte-coder/devtrack/pull/5355)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/5355?label=) |
-| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Mentor and Personality prompts gave the model a 365-day count beside 90-day figures; every figure now states its period, with eval coverage ([#4725](https://github.com/Priyanshu-byte-coder/devtrack/pull/4725)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/4725?label=) |
-| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Feature: AI Mentor insight cards translated into Spanish, Hindi and Portuguese ([#4723](https://github.com/Priyanshu-byte-coder/devtrack/pull/4723)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/4723?label=) |
-| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Mentor counted the last 30 *active* days as the last 30 calendar days ([#4129](https://github.com/Priyanshu-byte-coder/devtrack/pull/4129)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/4129?label=) |
-| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | "Fast PR turnaround" was hidden from the fastest mergers ([#4452](https://github.com/Priyanshu-byte-coder/devtrack/pull/4452)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/4452?label=) |
-| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Resume fallback wrote broken sentences ([#4454](https://github.com/Priyanshu-byte-coder/devtrack/pull/4454)) | ![](https://img.shields.io/github/pulls/detail/state/Priyanshu-byte-coder/devtrack/4454?label=) |
-| [CVXPY](https://github.com/cvxpy/cvxpy) | Quasiconvex (DQCP) problems gave wrong results when a subproblem hit an iteration limit ([#3844](https://github.com/cvxpy/cvxpy/pull/3844)) | ![](https://img.shields.io/github/pulls/detail/state/cvxpy/cvxpy/3844?label=) |
-| [NiReports](https://github.com/nipreps/nireports) | Relative template paths were not resolved from the bootstrap file ([#323](https://github.com/nipreps/nireports/pull/323)) | ![](https://img.shields.io/github/pulls/detail/state/nipreps/nireports/323?label=) |
-| [NiReports](https://github.com/nipreps/nireports) | `RaincloudPlot` did not pass all its options to the plotting function ([#322](https://github.com/nipreps/nireports/pull/322)) | ![](https://img.shields.io/github/pulls/detail/state/nipreps/nireports/322?label=) |
-| [GoReleaser](https://github.com/goreleaser/goreleaser) | Release notes kept a stray colon on every line when commit hashes were hidden ([#7447](https://github.com/goreleaser/goreleaser/pull/7447)) | ![](https://img.shields.io/github/pulls/detail/state/goreleaser/goreleaser/7447?label=) |
-| [Brian2](https://github.com/brian-team/brian2) | Importing pandas states with mixed data types failed ([#1997](https://github.com/brian-team/brian2/pull/1997)) | ![](https://img.shields.io/github/pulls/detail/state/brian-team/brian2/1997?label=) |
-| [Brian2](https://github.com/brian-team/brian2) | `KeyError` in `Network.restore()` for `run_regularly` clocks ([#1971](https://github.com/brian-team/brian2/pull/1971)) | ![](https://img.shields.io/github/pulls/detail/state/brian-team/brian2/1971?label=) |
-| [PyTorch](https://github.com/pytorch/pytorch) | `Sequential *= n` broke on named submodules ([#208655](https://github.com/pytorch/pytorch/pull/208655)) | ![](https://img.shields.io/github/pulls/detail/state/pytorch/pytorch/208655?label=) |
-| [PyTorch](https://github.com/pytorch/pytorch) | `ParameterList`/`ParameterDict` stayed half-changed when a value was rejected ([#208656](https://github.com/pytorch/pytorch/pull/208656)) | ![](https://img.shields.io/github/pulls/detail/state/pytorch/pytorch/208656?label=) |
-| [peakdet](https://github.com/physiopy/peakdet) | Peak detection crashed with NumPy 2.4 and later ([#113](https://github.com/physiopy/peakdet/pull/113)) | ![](https://img.shields.io/github/pulls/detail/state/physiopy/peakdet/113?label=) |
-| [CBRAIN CLI](https://github.com/aces/cbrain-cli) | `project list` stopped at 50 projects for administrators and site managers ([#120](https://github.com/aces/cbrain-cli/pull/120)) | ![](https://img.shields.io/github/pulls/detail/state/aces/cbrain-cli/120?label=) |
-| [CBRAIN CLI](https://github.com/aces/cbrain-cli) | Some uploaded files silently arrived under the wrong name ([#113](https://github.com/aces/cbrain-cli/pull/113)) | ![](https://img.shields.io/github/pulls/detail/state/aces/cbrain-cli/113?label=) |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Feature: Project Tutor chat reads the source files a question is about ([#5409](https://github.com/Priyanshu-byte-coder/devtrack/pull/5409)) | Merged |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Project Tutor's analysis left out main sections of the README ([#5408](https://github.com/Priyanshu-byte-coder/devtrack/pull/5408)) | Merged |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Project Tutor chat missed README sections whose heading used other words than the question ([#5407](https://github.com/Priyanshu-byte-coder/devtrack/pull/5407)) | Merged |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Resume misstated the number of merged pull requests ([#5357](https://github.com/Priyanshu-byte-coder/devtrack/pull/5357)) | Merged |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Resume left out merged pull requests to other people's projects ([#5356](https://github.com/Priyanshu-byte-coder/devtrack/pull/5356)) | Merged |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Project Tutor did not read source files in nested folders ([#5355](https://github.com/Priyanshu-byte-coder/devtrack/pull/5355)) | Merged |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Mentor and Personality prompts gave the model a 365-day count beside 90-day figures; every figure now states its period, with eval coverage ([#4725](https://github.com/Priyanshu-byte-coder/devtrack/pull/4725)) | Merged |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Feature: AI Mentor insight cards translated into Spanish, Hindi and Portuguese ([#4723](https://github.com/Priyanshu-byte-coder/devtrack/pull/4723)) | Merged |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Mentor counted the last 30 *active* days as the last 30 calendar days ([#4129](https://github.com/Priyanshu-byte-coder/devtrack/pull/4129)) | Merged |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | "Fast PR turnaround" was hidden from the fastest mergers ([#4452](https://github.com/Priyanshu-byte-coder/devtrack/pull/4452)) | Merged |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Resume fallback wrote broken sentences ([#4454](https://github.com/Priyanshu-byte-coder/devtrack/pull/4454)) | Merged |
+| [PySCIPOpt](https://github.com/scipopt/PySCIPOpt) | `addExprNonlinear()` ignored constants and crashed on linear expressions ([#1319](https://github.com/scipopt/PySCIPOpt/pull/1319)) | Merged |
+| [PySCIPOpt](https://github.com/scipopt/PySCIPOpt) | `translateSubSol()` could assign a sub-problem's solution to the wrong variables ([#1318](https://github.com/scipopt/PySCIPOpt/pull/1318)) | Open |
+| [PySCIPOpt](https://github.com/scipopt/PySCIPOpt) | `copyLargeNeighborhoodSearch()` fixed the wrong variables or crashed after presolving ([#1317](https://github.com/scipopt/PySCIPOpt/pull/1317)) | Open |
+| [skfolio](https://github.com/skfolio/skfolio) | Portfolio optimization returned weights that broke the constraints when the solver hit its iteration limit ([#655](https://github.com/skfolio/skfolio/pull/655)) | Open |
+| [CVXPY](https://github.com/cvxpy/cvxpy) | Quasiconvex (DQCP) problems gave wrong results when a subproblem hit an iteration limit ([#3844](https://github.com/cvxpy/cvxpy/pull/3844)) | Open |
+| [NiReports](https://github.com/nipreps/nireports) | Relative template paths were not resolved from the bootstrap file ([#323](https://github.com/nipreps/nireports/pull/323)) | Open |
+| [NiReports](https://github.com/nipreps/nireports) | `RaincloudPlot` did not pass all its options to the plotting function ([#322](https://github.com/nipreps/nireports/pull/322)) | Open |
+| [GoReleaser](https://github.com/goreleaser/goreleaser) | Release notes kept a stray colon on every line when commit hashes were hidden ([#7447](https://github.com/goreleaser/goreleaser/pull/7447)) | Open |
+| [Brian2](https://github.com/brian-team/brian2) | Importing pandas states with mixed data types failed ([#1997](https://github.com/brian-team/brian2/pull/1997)) | Open |
+| [Brian2](https://github.com/brian-team/brian2) | `KeyError` in `Network.restore()` for `run_regularly` clocks ([#1971](https://github.com/brian-team/brian2/pull/1971)) | Open |
+| [PyTorch](https://github.com/pytorch/pytorch) | `Sequential *= n` broke on named submodules ([#208655](https://github.com/pytorch/pytorch/pull/208655)) | Open |
+| [PyTorch](https://github.com/pytorch/pytorch) | `ParameterList`/`ParameterDict` stayed half-changed when a value was rejected ([#208656](https://github.com/pytorch/pytorch/pull/208656)) | Open |
+| [peakdet](https://github.com/physiopy/peakdet) | Peak detection crashed with NumPy 2.4 and later ([#113](https://github.com/physiopy/peakdet/pull/113)) | Open |
+| [CBRAIN CLI](https://github.com/aces/cbrain-cli) | `project list` stopped at 50 projects for administrators and site managers ([#120](https://github.com/aces/cbrain-cli/pull/120)) | Open |
+| [CBRAIN CLI](https://github.com/aces/cbrain-cli) | Some uploaded files silently arrived under the wrong name ([#113](https://github.com/aces/cbrain-cli/pull/113)) | Open |
 
 ### 🚀 Featured projects
 
