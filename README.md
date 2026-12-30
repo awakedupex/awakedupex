@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Mathematics &amp; Computing @ BITS Pilani, Goa</b><br>
-  I build AI agents, reliable backends and cross-platform apps, and I contribute to open source (DevTrack, PyTorch, Brian2, GoReleaser).
+  I build AI agents, reliable backends and cross-platform apps, and I contribute to open source (DevTrack, PySCIPOpt, GoReleaser).
 </p>
 
 <p align="center">
@@ -36,13 +36,13 @@
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | "Fast PR turnaround" was hidden from the fastest mergers ([#4452](https://github.com/Priyanshu-byte-coder/devtrack/pull/4452)) | Merged |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Resume fallback wrote broken sentences ([#4454](https://github.com/Priyanshu-byte-coder/devtrack/pull/4454)) | Merged |
 | [PySCIPOpt](https://github.com/scipopt/PySCIPOpt) | `addExprNonlinear()` ignored constants and crashed on linear expressions ([#1319](https://github.com/scipopt/PySCIPOpt/pull/1319)) | Merged |
+| [GoReleaser](https://github.com/goreleaser/goreleaser) | Release notes kept a stray colon on every line when commit hashes were hidden ([#7447](https://github.com/goreleaser/goreleaser/pull/7447)) | Merged |
 | [PySCIPOpt](https://github.com/scipopt/PySCIPOpt) | `translateSubSol()` could assign a sub-problem's solution to the wrong variables ([#1318](https://github.com/scipopt/PySCIPOpt/pull/1318)) | Open |
 | [PySCIPOpt](https://github.com/scipopt/PySCIPOpt) | `copyLargeNeighborhoodSearch()` fixed the wrong variables or crashed after presolving ([#1317](https://github.com/scipopt/PySCIPOpt/pull/1317)) | Open |
 | [skfolio](https://github.com/skfolio/skfolio) | Portfolio optimization returned weights that broke the constraints when the solver hit its iteration limit ([#655](https://github.com/skfolio/skfolio/pull/655)) | Open |
 | [CVXPY](https://github.com/cvxpy/cvxpy) | Quasiconvex (DQCP) problems gave wrong results when a subproblem hit an iteration limit ([#3844](https://github.com/cvxpy/cvxpy/pull/3844)) | Open |
 | [NiReports](https://github.com/nipreps/nireports) | Relative template paths were not resolved from the bootstrap file ([#323](https://github.com/nipreps/nireports/pull/323)) | Open |
 | [NiReports](https://github.com/nipreps/nireports) | `RaincloudPlot` did not pass all its options to the plotting function ([#322](https://github.com/nipreps/nireports/pull/322)) | Open |
-| [GoReleaser](https://github.com/goreleaser/goreleaser) | Release notes kept a stray colon on every line when commit hashes were hidden ([#7447](https://github.com/goreleaser/goreleaser/pull/7447)) | Open |
 | [Brian2](https://github.com/brian-team/brian2) | Importing pandas states with mixed data types failed ([#1997](https://github.com/brian-team/brian2/pull/1997)) | Open |
 | [Brian2](https://github.com/brian-team/brian2) | `KeyError` in `Network.restore()` for `run_regularly` clocks ([#1971](https://github.com/brian-team/brian2/pull/1971)) | Open |
 | [PyTorch](https://github.com/pytorch/pytorch) | `Sequential *= n` broke on named submodules ([#208655](https://github.com/pytorch/pytorch/pull/208655)) | Open |
