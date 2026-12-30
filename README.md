@@ -25,6 +25,8 @@
 | Project | Contribution | Status |
 |---|---|---|
 | [Stockfish](https://github.com/official-stockfish/Stockfish) | The `pyshbench` benchmark script repeated a CPU affinity warning on every run on platforms such as macOS ([#7535](https://github.com/official-stockfish/Stockfish/pull/7535)) | Merged ([`bf80d08`](https://github.com/official-stockfish/Stockfish/commit/bf80d08c23f7336458c7b0860f6424fd7c780df8)) |
+| [PySCIPOpt](https://github.com/scipopt/PySCIPOpt) | `addExprNonlinear()` ignored constants and crashed on linear expressions ([#1319](https://github.com/scipopt/PySCIPOpt/pull/1319)) | Merged |
+| [GoReleaser](https://github.com/goreleaser/goreleaser) | Release notes kept a stray colon on every line when commit hashes were hidden ([#7447](https://github.com/goreleaser/goreleaser/pull/7447)) | Merged |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Feature: Project Tutor chat reads the source files a question is about ([#5409](https://github.com/Priyanshu-byte-coder/devtrack/pull/5409)) | Merged |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Project Tutor's analysis left out main sections of the README ([#5408](https://github.com/Priyanshu-byte-coder/devtrack/pull/5408)) | Merged |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Project Tutor chat missed README sections whose heading used other words than the question ([#5407](https://github.com/Priyanshu-byte-coder/devtrack/pull/5407)) | Merged |
@@ -36,8 +38,6 @@
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Mentor counted the last 30 *active* days as the last 30 calendar days ([#4129](https://github.com/Priyanshu-byte-coder/devtrack/pull/4129)) | Merged |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | "Fast PR turnaround" was hidden from the fastest mergers ([#4452](https://github.com/Priyanshu-byte-coder/devtrack/pull/4452)) | Merged |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | AI Resume fallback wrote broken sentences ([#4454](https://github.com/Priyanshu-byte-coder/devtrack/pull/4454)) | Merged |
-| [PySCIPOpt](https://github.com/scipopt/PySCIPOpt) | `addExprNonlinear()` ignored constants and crashed on linear expressions ([#1319](https://github.com/scipopt/PySCIPOpt/pull/1319)) | Merged |
-| [GoReleaser](https://github.com/goreleaser/goreleaser) | Release notes kept a stray colon on every line when commit hashes were hidden ([#7447](https://github.com/goreleaser/goreleaser/pull/7447)) | Merged |
 | [PySCIPOpt](https://github.com/scipopt/PySCIPOpt) | `translateSubSol()` could assign a sub-problem's solution to the wrong variables ([#1318](https://github.com/scipopt/PySCIPOpt/pull/1318)) | Open |
 | [PySCIPOpt](https://github.com/scipopt/PySCIPOpt) | `copyLargeNeighborhoodSearch()` fixed the wrong variables or crashed after presolving ([#1317](https://github.com/scipopt/PySCIPOpt/pull/1317)) | Open |
 | [skfolio](https://github.com/skfolio/skfolio) | Portfolio optimization returned weights that broke the constraints when the solver hit its iteration limit ([#655](https://github.com/skfolio/skfolio/pull/655)) | Open |
