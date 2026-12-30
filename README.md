@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Mathematics &amp; Computing @ BITS Pilani, Goa</b><br>
-  I build AI agents, reliable backends and cross-platform apps, and I contribute to open source (DevTrack, PySCIPOpt, GoReleaser).
+  I build AI agents, reliable backends and cross-platform apps, and I contribute to open source (Stockfish, DevTrack, PySCIPOpt, GoReleaser).
 </p>
 
 <p align="center">
@@ -24,6 +24,7 @@
 
 | Project | Contribution | Status |
 |---|---|---|
+| [Stockfish](https://github.com/official-stockfish/Stockfish) | The `pyshbench` benchmark script repeated a CPU affinity warning on every run on platforms such as macOS ([#7535](https://github.com/official-stockfish/Stockfish/pull/7535)) | Merged ([`bf80d08`](https://github.com/official-stockfish/Stockfish/commit/bf80d08c23f7336458c7b0860f6424fd7c780df8)) |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Feature: Project Tutor chat reads the source files a question is about ([#5409](https://github.com/Priyanshu-byte-coder/devtrack/pull/5409)) | Merged |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Project Tutor's analysis left out main sections of the README ([#5408](https://github.com/Priyanshu-byte-coder/devtrack/pull/5408)) | Merged |
 | [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | Project Tutor chat missed README sections whose heading used other words than the question ([#5407](https://github.com/Priyanshu-byte-coder/devtrack/pull/5407)) | Merged |
